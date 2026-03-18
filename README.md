@@ -15,6 +15,6 @@
 
 ![alt text](https://github.com/RiteHist/k8s-homework-9/blob/main/media/1.PNG?raw=true)
 
-Резултат выполнения команды `kubectl get nodes` на control plane ноде:
+Результат выполнения комманды `kubectl get nodes` на control plane ноде:
 
 ![alt text](https://github.com/RiteHist/k8s-homework-9/blob/main/media/2.PNG?raw=true)
