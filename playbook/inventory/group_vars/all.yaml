@@ -1,0 +1,4 @@
+ansible_user: ritehist
+cluster_name: coolest
+kube_network_plugin: calico
+container_manager: containerd
